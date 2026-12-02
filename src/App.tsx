@@ -63,17 +63,42 @@ const App: React.FC = () => {
       number: '01',
       title: 'Agile Partners (March 2023 - present)',
       subtitle: {
-        text: 'I participate in the development and support of both the marketing website and the company\'s main product:',
+        text: 'Web Developer. I\'m the developer behind transcard.com, the website of Transcard, a US fintech company:',
         list: [
-          'Marketing website: I develop landing pages and promotional pages on HubSpot CMS using Bootstrap, SCSS, CSS, JavaScript, and Swiper. I ensure adaptability, cross-browser compatibility, and compliance with brand guidelines. I optimize pages for loading speed and SEO.',
-          'Product part: I work with a modern stack: Astro, Vite, Tailwind CSS, TypeScript, JavaScript, React. I create reusable components, ensure high performance, implement interactive elements, and adaptive design.'
+          'The site runs on HubSpot CMS and I take care of pretty much everything there: templates, modules, the blog with filters and search, animations, and fixing whatever breaks in Safari.',
+          'I build clickable prototypes of Transcard\'s payment products (SMART Hub, SMART Exchange), so the team can try ideas before real development. Mostly React + Tailwind, some in Astro and Nuxt.',
+          'I moved the HubSpot site into git with daily automatic snapshots and visual checks, so every change can be compared and rolled back.',
         ],
-        subtext: 'I actively collaborate with the design and marketing teams, suggest UX/UI improvements, and monitor code quality.'
       },
     },
     {
       number: '02',
-      title: 'Let`s Dispatch (Nov. 2022 - March 2023)',
+      title: 'Laziar (Oct. 2025 - present, part-time)',
+      subtitle: {
+        text: 'Frontend Developer. Angular work on Laziar\'s media products: the AGORA news website, an advertising portal and a publishing platform:',
+        list: [
+          'News site: feeds, publisher pages, article embeds, mobile navigation and server-side rendering.',
+          'Ad portal: redid most of the UI.',
+          'I started and maintain @laziar/components, our shared Angular component library (around 50 components, a docs site and a dark theme). It gets published to GitLab automatically on every merge, so all our projects use the same buttons, tables, calendars and so on.',
+        ],
+        subtext: 'Technologies: Angular, SCSS.',
+      },
+    },
+    {
+      number: '03',
+      title: 'AGORA (Dec. 2024 - Sept. 2025, part-time)',
+      subtitle: {
+        text: 'Frontend Developer. Angular frontend for AGORA, an independent news outlet in Moldova:',
+        list: [
+          'Built pages like the news builder, the subscription page and account settings.',
+          'Spent a lot of time on shared components: cards, articles, buttons and forms.',
+        ],
+        subtext: 'Technologies: Angular, SCSS.',
+      },
+    },
+    {
+      number: '04',
+      title: 'Let`s Dispatch (Nov. 2022 - Dec. 2023)',
       subtitle: {
         text: 'Developed the Let`s Dispatch web application — a system for managing dispatch tasks. Main stack: PHP, HTML, CSS, JavaScript.',
         list: [
@@ -85,8 +110,8 @@ const App: React.FC = () => {
       },
     },
     {
-      number: '03',
-      title: 'SRL TARASENCO VLADIMIR (freelance) (Nov. 2021 - Nov. 2022)',
+      number: '05',
+      title: 'ÎI TARASENCO VLADIMIR (freelance) (Nov. 2021 - Nov. 2022)',
       subtitle: {
         text: 'I have developed single-page and small-page websites, such as:',
         list: [
@@ -99,9 +124,9 @@ const App: React.FC = () => {
       },
     },
     {
-      number: '04',
-      title: 'Arama R (May 2018 - Nov.2022)',
-      subtitle: 'Tehnolog developer: Engineering & Project Management',
+      number: '06',
+      title: 'Arama R (May 2018 - Nov. 2022)',
+      subtitle: 'Technologist: engineering and project management in furniture production.',
     },
   ];
 
