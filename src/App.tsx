@@ -34,6 +34,9 @@ import Cresco from './img/Cresco.png';
 import Agora from './img/agora.png';
 import Photo from './img/photo.png';
 import Mobilus from './img/Mobilus.png';
+import LaziarComponents from './img/laziar-components.png';
+import AgilePartners from './img/agile-partners.png';
+import FoundationTerminal from './img/foundation-terminal.png';
 
 // Icons
 import Angular from './img/icons/angular-icon.svg';
@@ -204,6 +207,21 @@ const App: React.FC = () => {
   ];
 
   const projectsData = [
+    {
+      href: 'https://valtar1999.github.io/Laziar-Components/getting-started',
+      img: LaziarComponents,
+      title: 'Laziar Components',
+    },
+    {
+      href: 'https://valtar1999.github.io/-Agile-Partners/',
+      img: AgilePartners,
+      title: 'Agile Partners',
+    },
+    {
+      href: 'https://valtar1999.github.io/foundation-terminal/',
+      img: FoundationTerminal,
+      title: 'Foundation Terminal',
+    },
     {
       href: 'https://valtar1999.github.io/Mobilus/',
       img: Mobilus,
