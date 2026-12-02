@@ -2,14 +2,14 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 
-interface Project {
+interface ProjectItem {
   href?: string;
   img?: string;
   title?: string;
 }
 
 interface ProjectProps {
-  projects?: Project[];
+  projects?: ProjectItem[];
 }
 
 const Project: React.FC<ProjectProps> = ({ projects }) => {
